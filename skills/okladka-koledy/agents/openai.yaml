@@ -1,0 +1,4 @@
+interface:
+  display_name: "Okładka kolędy"
+  short_description: "Miniaturowa szopka z logo mafiaAI.pl w drewnie"
+  default_prompt: "Użyj $okladka-koledy i zrób mi okładkę kolędy „Cicha noc”."
